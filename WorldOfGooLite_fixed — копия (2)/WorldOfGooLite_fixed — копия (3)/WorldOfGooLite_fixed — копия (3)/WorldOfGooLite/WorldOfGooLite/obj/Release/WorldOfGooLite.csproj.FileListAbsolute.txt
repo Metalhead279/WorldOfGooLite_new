@@ -1,0 +1,8 @@
+C:\Users\Metalhead\Downloads\Telegram Desktop\WorldOfGooLite_fixed\WorldOfGooLite\WorldOfGooLite\bin\Release\WorldOfGooLite.exe.config
+C:\Users\Metalhead\Downloads\Telegram Desktop\WorldOfGooLite_fixed\WorldOfGooLite\WorldOfGooLite\bin\Release\WorldOfGooLite.exe
+C:\Users\Metalhead\Downloads\Telegram Desktop\WorldOfGooLite_fixed\WorldOfGooLite\WorldOfGooLite\bin\Release\WorldOfGooLite.pdb
+C:\Users\Metalhead\Downloads\Telegram Desktop\WorldOfGooLite_fixed\WorldOfGooLite\WorldOfGooLite\obj\Release\WorldOfGooLite.csproj.AssemblyReference.cache
+C:\Users\Metalhead\Downloads\Telegram Desktop\WorldOfGooLite_fixed\WorldOfGooLite\WorldOfGooLite\obj\Release\WorldOfGooLite.csproj.CoreCompileInputs.cache
+C:\Users\Metalhead\Downloads\Telegram Desktop\WorldOfGooLite_fixed\WorldOfGooLite\WorldOfGooLite\obj\Release\WorldOfGooLite.exe
+C:\Users\Metalhead\Downloads\Telegram Desktop\WorldOfGooLite_fixed\WorldOfGooLite\WorldOfGooLite\obj\Release\WorldOfGooLite.pdb
+C:\Users\Metalhead\Downloads\Telegram Desktop\WorldOfGooLite_fixed\WorldOfGooLite\WorldOfGooLite\obj\Release\WorldOfGooLite.exe.config

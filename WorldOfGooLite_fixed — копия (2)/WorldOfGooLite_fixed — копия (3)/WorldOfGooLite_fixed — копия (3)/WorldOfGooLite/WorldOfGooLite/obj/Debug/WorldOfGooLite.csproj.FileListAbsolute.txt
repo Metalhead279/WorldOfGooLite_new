@@ -1,0 +1,32 @@
+C:\Users\Metalhead\Downloads\Telegram Desktop\WorldOfGooLite_fixed\WorldOfGooLite\WorldOfGooLite\bin\Debug\WorldOfGooLite.exe.config
+C:\Users\Metalhead\Downloads\Telegram Desktop\WorldOfGooLite_fixed\WorldOfGooLite\WorldOfGooLite\bin\Debug\WorldOfGooLite.exe
+C:\Users\Metalhead\Downloads\Telegram Desktop\WorldOfGooLite_fixed\WorldOfGooLite\WorldOfGooLite\bin\Debug\WorldOfGooLite.pdb
+C:\Users\Metalhead\Downloads\Telegram Desktop\WorldOfGooLite_fixed\WorldOfGooLite\WorldOfGooLite\obj\Debug\WorldOfGooLite.csproj.AssemblyReference.cache
+C:\Users\Metalhead\Downloads\Telegram Desktop\WorldOfGooLite_fixed\WorldOfGooLite\WorldOfGooLite\obj\Debug\WorldOfGooLite.csproj.CoreCompileInputs.cache
+C:\Users\Metalhead\Downloads\Telegram Desktop\WorldOfGooLite_fixed\WorldOfGooLite\WorldOfGooLite\obj\Debug\WorldOfGooLite.exe
+C:\Users\Metalhead\Downloads\Telegram Desktop\WorldOfGooLite_fixed\WorldOfGooLite\WorldOfGooLite\obj\Debug\WorldOfGooLite.pdb
+C:\Users\Metalhead\Downloads\Telegram Desktop\WorldOfGooLite_fixed\WorldOfGooLite\WorldOfGooLite\obj\Debug\WorldOfGooLite.exe.config
+C:\Users\Metalhead\Downloads\Telegram Desktop\WorldOfGooLite_fixed\WorldOfGooLite\WorldOfGooLite\obj\Debug\WorldOfGooLite.UI.MainForm.resources
+C:\Users\Metalhead\Downloads\Telegram Desktop\WorldOfGooLite_fixed\WorldOfGooLite\WorldOfGooLite\obj\Debug\WorldOfGooLite.csproj.GenerateResource.cache
+C:\Учёба\Разработка Windows приложений\WorldOfGooLite_fixed — копия (3)\WorldOfGooLite\WorldOfGooLite\bin\Debug\WorldOfGooLite.exe.config
+C:\Учёба\Разработка Windows приложений\WorldOfGooLite_fixed — копия (3)\WorldOfGooLite\WorldOfGooLite\bin\Debug\WorldOfGooLite.exe
+C:\Учёба\Разработка Windows приложений\WorldOfGooLite_fixed — копия (3)\WorldOfGooLite\WorldOfGooLite\bin\Debug\WorldOfGooLite.pdb
+C:\Учёба\Разработка Windows приложений\WorldOfGooLite_fixed — копия (3)\WorldOfGooLite\WorldOfGooLite\obj\Debug\WorldOfGooLite.csproj.AssemblyReference.cache
+C:\Учёба\Разработка Windows приложений\WorldOfGooLite_fixed — копия (3)\WorldOfGooLite\WorldOfGooLite\obj\Debug\WorldOfGooLite.exe.config
+C:\Учёба\Разработка Windows приложений\WorldOfGooLite_fixed — копия (3)\WorldOfGooLite\WorldOfGooLite\obj\Debug\WorldOfGooLite.UI.MainForm.resources
+C:\Учёба\Разработка Windows приложений\WorldOfGooLite_fixed — копия (3)\WorldOfGooLite\WorldOfGooLite\obj\Debug\WorldOfGooLite.csproj.GenerateResource.cache
+C:\Учёба\Разработка Windows приложений\WorldOfGooLite_fixed — копия (3)\WorldOfGooLite\WorldOfGooLite\obj\Debug\WorldOfGooLite.csproj.CoreCompileInputs.cache
+C:\Учёба\Разработка Windows приложений\WorldOfGooLite_fixed — копия (3)\WorldOfGooLite\WorldOfGooLite\obj\Debug\WorldOfGooLite.exe
+C:\Учёба\Разработка Windows приложений\WorldOfGooLite_fixed — копия (3)\WorldOfGooLite\WorldOfGooLite\obj\Debug\WorldOfGooLite.pdb
+C:\Учёба\Разработка Windows приложений\WorldOfGooLite_fixed — копия (3)\WorldOfGooLite\WorldOfGooLite\bin\Debug\Assets\levels_background.png
+C:\Учёба\Разработка Windows приложений\WorldOfGooLite_fixed — копия (3)\WorldOfGooLite_fixed — копия (3)\WorldOfGooLite\WorldOfGooLite\bin\Debug\Assets\levels_background.png
+C:\Учёба\Разработка Windows приложений\WorldOfGooLite_fixed — копия (3)\WorldOfGooLite_fixed — копия (3)\WorldOfGooLite\WorldOfGooLite\bin\Debug\WorldOfGooLite.exe.config
+C:\Учёба\Разработка Windows приложений\WorldOfGooLite_fixed — копия (3)\WorldOfGooLite_fixed — копия (3)\WorldOfGooLite\WorldOfGooLite\bin\Debug\WorldOfGooLite.exe
+C:\Учёба\Разработка Windows приложений\WorldOfGooLite_fixed — копия (3)\WorldOfGooLite_fixed — копия (3)\WorldOfGooLite\WorldOfGooLite\bin\Debug\WorldOfGooLite.pdb
+C:\Учёба\Разработка Windows приложений\WorldOfGooLite_fixed — копия (3)\WorldOfGooLite_fixed — копия (3)\WorldOfGooLite\WorldOfGooLite\obj\Debug\WorldOfGooLite.csproj.AssemblyReference.cache
+C:\Учёба\Разработка Windows приложений\WorldOfGooLite_fixed — копия (3)\WorldOfGooLite_fixed — копия (3)\WorldOfGooLite\WorldOfGooLite\obj\Debug\WorldOfGooLite.exe.config
+C:\Учёба\Разработка Windows приложений\WorldOfGooLite_fixed — копия (3)\WorldOfGooLite_fixed — копия (3)\WorldOfGooLite\WorldOfGooLite\obj\Debug\WorldOfGooLite.UI.MainForm.resources
+C:\Учёба\Разработка Windows приложений\WorldOfGooLite_fixed — копия (3)\WorldOfGooLite_fixed — копия (3)\WorldOfGooLite\WorldOfGooLite\obj\Debug\WorldOfGooLite.csproj.GenerateResource.cache
+C:\Учёба\Разработка Windows приложений\WorldOfGooLite_fixed — копия (3)\WorldOfGooLite_fixed — копия (3)\WorldOfGooLite\WorldOfGooLite\obj\Debug\WorldOfGooLite.csproj.CoreCompileInputs.cache
+C:\Учёба\Разработка Windows приложений\WorldOfGooLite_fixed — копия (3)\WorldOfGooLite_fixed — копия (3)\WorldOfGooLite\WorldOfGooLite\obj\Debug\WorldOfGooLite.exe
+C:\Учёба\Разработка Windows приложений\WorldOfGooLite_fixed — копия (3)\WorldOfGooLite_fixed — копия (3)\WorldOfGooLite\WorldOfGooLite\obj\Debug\WorldOfGooLite.pdb
